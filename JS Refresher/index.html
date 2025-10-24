@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let a = 45;
+        console.log(a);
+
+        function Hello() {
+            console.log("Hey , React is intersting");
+        }
+        Hello();
+
+        let obj = {
+            a: 2,
+            b: 'React',
+            func: function newFun(mynum) {
+                console.log('This is me' + mynum);
+            }
+        }
+        document.addEventListener('click', function clickFunc() {
+            console.log("clicked");
+            // alert("hello");
+            // confirm("Are you sure?");
+        })
+        let arr = [34, 22, 12]; //.map, .reverse, 
+        arr.forEach(element => {
+            console.log(element);
+        })
+
+        //foreach Returns undefined
+        //Performs given operation on each element of the array
+        let chars = ['Hello', 'world!!!'];
+
+        var retVal = chars.forEach(word => {
+            console.log("Saving to db: " + word)
+        })
+
+        console.log(retVal);
+
+        //map Returns new array with transformed elements, leaving back original array unchanged.
+        //Performs given "transformation" on a "copy" of each element
+        var lengths = chars.map(word => {
+            return word.length
+        })
+
+        console.log(lengths) //[5,8]
+
+        let date = new Date() //date
+
+       console.log(this);
+        function newFun1(mynum) {
+                console.log('This is me ' + this);
+            }
+      let newFun2=(mynum)=> {
+                console.log('This is me ' + mynum);
+            }
+            newFun1(28);
+            newFun2(5);
+
+
+            let mobj={
+                a:this,
+                myfunc: function (){
+                    console.log(this);  
+            },
+            myfuncnew: (number)=>{
+                console.log(this);
+            }
+        }
+        mobj.myfunc();
+        //with arrow function it bind this with what we have in object but normal function it will return it's own this i.e object
+       //regular function has their own this but arrow function dont
+        mobj.myfuncnew();
+        console.log(mobj.a);
+
+
+        //callback function is fired after another function is finished, used to avoid blocking
+        setTimeout(()=>{
+            console.log("yshdh");
+        },3000);
+        console.log("I am below script");
+
+        //promise is like a container for future a future value. It's either resolved or rejected.
+            </script>
+</head>
+
+<body>
+    <h1>I am learning js</h1>
+</body>
+
+</html>
